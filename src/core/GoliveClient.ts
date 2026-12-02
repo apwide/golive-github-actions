@@ -49,6 +49,7 @@ export function setupGolive({ goliveUrl, ...authConfig }: GoliveClientConfig) {
     baseUrl: goliveUrl || 'https://golive.apwide.net/api',
     headers: {
       ...client.getConfig().headers || {},
+      'User-Agent': 'Golive Github Action',
       ...auth(authConfig)
     }
   })
